@@ -7,7 +7,13 @@ This is the first public beta package for Koubo Workflow UI / 口播画面编排
 Upload this file as a GitHub Release asset:
 
 ```text
-dist/口播画面编排台-0.1.0-arm64-mac.zip
+KouboWorkflowUI-0.1.0-beta-mac-arm64.zip
+```
+
+Release page:
+
+```text
+https://github.com/linhaixin45-cmyk/koubo-workflow-ui/releases/tag/v0.1.0-beta
 ```
 
 ## System
